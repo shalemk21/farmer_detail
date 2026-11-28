@@ -12,6 +12,6 @@ if __name__=="__main__":
     print("Enter Price per litre:")
     price=sys.argv[3]
 
-    total=price * quantity
+    total=float(price) * float(quantity)
 
     print(farmer_details(name,quantity,price,total))
